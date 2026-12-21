@@ -1,2 +1,6 @@
 dataset_yolo/
 dataset_yolo_obb/
+yolo11n-obb.pt
+yolo11n.pt
+modelos_finales/
+resultados_tf02/
